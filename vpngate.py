@@ -80,6 +80,13 @@ DEFAULT_EDGE_HOSTS = [
     "bestcf.030101.xyz:443",
     "cloudflare-ip.mofashi.ltd:443",
     "cdn.7zz.cn:443",
+    "dsxys.com:443",
+    "speed.cloudflare.com:443",
+    "cdnjs.cloudflare.com:443",
+    "workers.cloudflare.com:443",
+    "links1.cloudflare.com:443",
+    "dns.cloudflare-dns.com:443",
+    "www.shopify.com:443",
 ]
 
 DATA_CENTER_ORG_KEYWORDS = [
