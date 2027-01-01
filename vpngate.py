@@ -113,6 +113,19 @@ DEFAULT_EDGE_HOSTS = [
     "workers.cloudflare.com:443",
     "links1.cloudflare.com:443",
     "dns.cloudflare-dns.com:443",
+    # 2027-01 月度检查新增
+    "cf-cname.xingpingcn.top:443",
+    "www.asda.com:443",
+    "serviceshub.samsclub.com:443",
+    "www.allianz.com:443",
+    "skk.moe:443",
+    "yg1.ygkkk.dpdns.org:443",
+    "icook.hk:443",
+    "www.visa.com:443",
+    "www.visa.com.hk:443",
+    "www.digitalocean.com:443",
+    "sub.danfeng.eu.org:443",
+    "www.gov.ua:443",
 ]
 
 NON_TLS_PORTS = {80, 8080, 8880, 2052, 2082, 2086, 2095}
